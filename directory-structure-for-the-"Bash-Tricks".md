@@ -1,3 +1,4 @@
+```Bash
 Bash-Tricks/
 ├── backups/
 │   ├── backup_script_1/
@@ -22,3 +23,5 @@ Bash-Tricks/
 │       └── README.md
 ├── README.md
 └── .gitignore
+
+```
